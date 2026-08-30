@@ -1,0 +1,18 @@
+# Clé API et variables d'environnement (TRÈS IMPORTANT)
+.env
+
+# Environnement virtuel Python
+venv/
+.venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Configuration Streamlit locale
+.streamlit/secrets.toml
+
+# Fichiers système
+.DS_Store
+Thumbs.db
